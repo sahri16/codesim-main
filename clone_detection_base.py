@@ -4,12 +4,12 @@ import os
 class CloneDetectionExperiment:
     """
     Base class that runs a clone-detection experiment over the
-    SA-Dataset folder using a similarity function supplied by a subclass.
+    IR-Plag-Dataset folder using a similarity function supplied by a subclass.
 
     Subclasses only need to implement `compute_similarity(code_a, code_b)`.
     """
 
-    def __init__(self, dataset_folder_name="SA-Dataset", thresholds_to_try=None):
+    def __init__(self, dataset_folder_name="IR-Plag-Dataset", thresholds_to_try=None):
         self.dataset_path = os.path.join(os.getcwd(), dataset_folder_name)
         self.thresholds_to_try = thresholds_to_try or [0.5]
 
